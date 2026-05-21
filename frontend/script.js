@@ -1,5 +1,5 @@
 // ===== IMPORTANT: After deploying backend to Render, replace this URL =====
-const API_URL = 'https://your-backend-name.onrender.com';
+const API_URL ='https://portfolio-k0ud.onrender.com';
 
 // ===== TYPEWRITER EFFECT =====
 const roles = [
